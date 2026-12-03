@@ -212,8 +212,6 @@ export default defineConfig({
 
 축소화 동작을 제어하기 위해 `esbuild.minify*` 옵션을 사용하고 있었다면 이제 대신 `build.rolldownOptions.output.minify`를 사용할 수 있습니다. `esbuild.drop` 옵션을 사용하고 있었다면 이제 [`build.rolldownOptions.output.minify.compress.drop*` 옵션](https://oxc.rs/docs/guide/usage/minifier/dead-code-elimination)을 사용할 수 있습니다.
 
-프로퍼티 맹글링과 관련 옵션([`mangleProps`, `reserveProps`, `mangleQuoted`, `mangleCache`](https://esbuild.github.io/api/#mangle-props))은 Oxc에서 지원되지 않습니다. 이러한 옵션이 필요하다면 [oxc-project/oxc#15375](https://github.com/oxc-project/oxc/issues/15375)를 참고하세요.
-
 esbuild와 Oxc Minifier는 소스 코드에 대해 약간 다른 가정을 합니다. 축소화 도구 때문에 코드가 깨진다고 의심된다면 다음 문서에서 이러한 가정을 비교할 수 있습니다:
 
 - [esbuild 축소화 가정](https://esbuild.github.io/api/#minify-considerations)
@@ -370,7 +368,6 @@ const plugin = {
   - `shouldTransformCachedModule` 훅 ([rolldown#4389](https://github.com/rolldown/rolldown/issues/4389))
   - `resolveImportMeta` 훅 ([rolldown#1010](https://github.com/rolldown/rolldown/issues/1010))
   - `renderDynamicImport` 훅 ([rolldown#4532](https://github.com/rolldown/rolldown/issues/4532))
-  - `resolveFileUrl` 훅
 - `parseAst` / `parseAstAsync` 함수는 더 많은 기능을 가진 `parseSync` / `parse` 함수를 위해 지원 중단되었습니다.
 - 주석은 `renderChunk` 훅 이후가 아니라 이전에 제거됩니다.
 - [여기](https://rolldown.rs/reference/OutputOptions.comments)에 나열된 주석 외의 주석은 이동될 수 있습니다. Rollup은 인접 코드가 제거되는 경우에만 주석을 제거합니다.
