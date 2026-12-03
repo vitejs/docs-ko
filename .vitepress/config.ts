@@ -145,12 +145,6 @@ const config = defineConfig({
 
   themeConfig: {
     variant: 'vite',
-    banner: {
-      id: 'viteconf-2026',
-      text: 'ViteConf 2026 - 10월 15일, 온라인',
-      url: 'https://viteconf.org/',
-    },
-
     editLink: {
       pattern: 'https://github.com/vitejs/docs-ko/edit/main/:path',
       text: '이 페이지 수정하기',
