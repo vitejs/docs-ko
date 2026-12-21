@@ -27,7 +27,7 @@
    })
    ```
 
-   만약 [모듈 프리로드 폴리필](/config/build-options.md#build-polyfillmodulepreload)을 비활성화하지 않았다면, 진입점에 폴리필을 가져와야 합니다.
+   만약 [모듈 프리로드 폴리필](/config/build-options.md#build-modulepreload)을 비활성화하지 않았다면, 진입점에 폴리필을 가져와야 합니다.
 
    ```js
    // 앱 진입점의 시작 부분에 추가합니다
