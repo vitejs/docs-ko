@@ -473,7 +473,7 @@ export default defineConfig({
 - **타입:** `false | (sourcePath: string, sourcemapPath: string) => boolean`
 - **기본값:** `(sourcePath) => /(?:^|[\\/])node_modules(?:[\\/]|$)/.test(sourcePath)`
 
-서버 소스 맵에서 소스 파일을 무시할지 여부로, [`x_google_ignoreList` 소스 맵 확장](https://developer.chrome.com/articles/x-google-ignore-list/) 필드를 채워 넣는 데 사용됩니다.
+서버 소스 맵에서 소스 파일을 무시할지 지정합니다. Vite는 이 설정에 따라 소스 맵의 `ignoreList` 필드를 채웁니다. 이전에는 이 필드를 [`x_google_ignoreList` 소스 맵 확장](https://developer.chrome.com/articles/x-google-ignore-list/)이라고 불렀습니다.
 
 `server.sourcemapIgnoreList`는 개발 서버에서 [`build.rolldownOptions.output.sourcemapIgnoreList`](https://rolldown.rs/reference/OutputOptions.sourcemapIgnoreList)에 해당합니다. 두 옵션의 차이는 Rolldown 함수가 `sourcePath`의 상대 경로로 호출되는 반면, `server.sourcemapIgnoreList`는 절대 경로로 호출된다는 점입니다. 개발 중에는 대부분의 모듈에서 맵과 소스가 같은 폴더에 있으므로, `sourcePath`의 상대 경로가 파일 이름 자체입니다. 이런 경우에는 절대 경로를 사용하면 편리합니다.
 
