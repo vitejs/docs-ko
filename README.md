@@ -66,7 +66,7 @@ Vite(프랑스어로 '빠른'을 의미하며 [`/vit/`](https://cdn.jsdelivr.net
    <a target="_blank" href="https://github.com/HaJunRyu"><img width="100" src="https://github.com/HaJunRyu.png" alt="HaJunRyu"></a>
    <a target="_blank" href="https://github.com/lwamuhaji"><img width="100" src="https://github.com/lwamuhaji.png" alt="lwamuhaji"></a>
    <a target="_blank" href="https://github.com/thilllon"><img width="100" src="https://github.com/thilllon.png" alt="thilllon"></a>
-   <a target="_blank" href="https://github.com/gyeongseokKang"><img width="100" src="https://github.com/gyeongseokKang.png" alt="gyeongseokKang"></a>
+   <a target="_blank" href="https://github.com/gyeongseokKang"><img width="100" src="https://github.com/ghost.png" alt="gyeongseokKang"></a>
    <a target="_blank" href="https://github.com/InJaEE"><img width="100" src="https://github.com/InJaEE.png" alt="InJaEE"></a>
    <a target="_blank" href="https://github.com/moonhee0507"><img width="100" src="https://github.com/moonhee0507.png" alt="moonhee0507"></a>
    <a target="_blank" href="https://github.com/maryoh2003"><img width="100" src="https://github.com/maryoh2003.png" alt="maryoh2003"></a>
